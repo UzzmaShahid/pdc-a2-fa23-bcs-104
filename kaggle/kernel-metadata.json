@@ -1,0 +1,17 @@
+{
+  "id": "uzzmashahid/fa23-bcs-104-retrain",
+  "title": "fa23-bcs-104-retrain",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "dansbecker/food-101",
+    "uzzmashahid/fa23-bcs-104-batches",
+    "uzzmashahid/fa23-bcs-104-checkpoint"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
